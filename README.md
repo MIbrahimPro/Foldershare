@@ -164,6 +164,8 @@ If your phone cannot open the page:
 - Check whether your firewall is blocking the port.
 - Try typing the `Network` link manually in the phone browser.
 
+Tip: Try connecting the pc to the phone hotspot and restarting the server
+
 If the QR code scans but the page does not load:
 
 - The QR is probably correct, but the devices may not be able to see each other on the network.
