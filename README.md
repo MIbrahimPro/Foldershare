@@ -28,7 +28,7 @@ Folder Share should work on:
 It only needs Python 3 and a web browser.
 
 The receiving device can be anything with a browser:
-
+(you may also upload from the other device back to orignal device,,,, so 2 way share is possible)
 - Android phone
 - iPhone or iPad
 - Windows PC
